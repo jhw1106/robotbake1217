@@ -290,9 +290,11 @@ def scene():
     # open delighted mouth
     ellipse(520, 546, 42, 24, INK)
     ellipse(520, 556, 26, 13, CORAL)
-    # blush
+    # blush + a tiny glowing nose dot between the eyes
     ellipse(404, 532, 30, 17, (255, 150, 140), 190)
     ellipse(636, 532, 30, 17, (255, 150, 140), 190)
+    circle(520, 508, 9, GOLD)
+    circle(517, 505, 3, FLOUR)
 
     # chef hat, tilted, with flour on top
     poly([(404, 342), (636, 310), (624, 398), (416, 414)], INK)
